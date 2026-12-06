@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://preetham-103.github.io/sitemap.xml
